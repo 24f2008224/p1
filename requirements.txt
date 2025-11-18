@@ -1,0 +1,6 @@
+Flask
+requests
+PyGithub
+python-dotenv
+pytest
+pytest-mock
